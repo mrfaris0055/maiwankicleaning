@@ -271,7 +271,16 @@
     return `https://wa.me/${BUSINESS_INFO.whatsappNumber}?text=${encodeURIComponent(message)}`;
   }
 
+  const PAGE_URLS = {
+    home: 'index.html',
+    services: 'services.html',
+    about: 'about.html',
+    blogs: 'blogs.html',
+  };
+
   function getInitialPage() {
+    const bodyPage = document.body && document.body.dataset ? document.body.dataset.page : '';
+    if (VALID_PAGES.includes(bodyPage)) return bodyPage;
     const hash = window.location.hash.replace('#', '');
     return VALID_PAGES.includes(hash) ? hash : 'home';
   }
@@ -1338,11 +1347,8 @@
 
   function navigateTo(page) {
     if (!VALID_PAGES.includes(page)) return;
-    state.currentPage = page;
-    state.mobileMenuOpen = false;
-    window.history.pushState(null, '', `#${page}`);
-    renderApp();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const targetUrl = PAGE_URLS[page] || 'index.html';
+    window.location.href = targetUrl;
   }
 
   function openQuoteModal(serviceTitle) {
