@@ -4,128 +4,128 @@
   const VALID_PAGES = ['home', 'services', 'about', 'blogs'];
 
   const BUSINESS_INFO = {
-    name: 'Maiwanki',
-    phone: '0810555768',
-    whatsappNumber: '234810555768',
+    name: 'Maiwanki Cleaning',
+    phone: '+92XXXXXXXXXX',
+    whatsappNumber: '92XXXXXXXXXX',
     whatsappUrl:
-      'https://wa.me/234810555768?text=Hello%20Maiwanki%2C%20I%20would%20like%20to%20request%20a%20plumbing%20service%20in%20Abuja.',
-    location: 'Abuja, Nigeria',
+      'https://wa.me/92XXXXXXXXXX?text=Hello%20Maiwanki%20Cleaning%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service.',
+    location: '[City, Country]',
+    workingHours: 'Mon–Sat 9am–8pm',
     serviceAreas: [
-      'Wuse & Wuse II',
-      'Maitama',
-      'Garki',
-      'Asokoro',
-      'Gwarinpa',
-      'Utako & Jabi',
-      'Katampe & Kubwa',
+      'Residential Homes',
+      'Apartments & Condos',
+      'Villas & Townhouses',
+      'Offices & Workspaces',
+      'Retail & Showrooms',
+      'Post-Renovation Sites',
     ],
   };
 
   const HERO_STATS = [
-    { value: '10,000+', label: 'Service Requests Submitted' },
-    { value: '500+', label: 'Verified Plumbing Professionals' },
-    { value: '24/7', label: 'Availability For Urgent Needs' },
+    { value: '10,000+', label: 'Spaces Cleaned & Restored' },
+    { value: '500+', label: 'Verified Cleaning Specialists' },
+    { value: 'Mon–Sat', label: '9am–8pm Reliable Scheduling' },
     { value: '98%', label: 'Customer Satisfaction Rating' },
   ];
 
   const SERVICES = [
     {
-      id: 'emergency-repair',
+      id: 'home-deep-cleaning',
       number: '01',
-      title: 'Urgent Leak & Burst Pipe Repair',
-      category: 'Emergency',
+      title: 'Home Deep Cleaning',
+      category: 'Residential',
       summary:
-        'Rapid leak isolation, pressure testing, and durable PPR or copper pipe replacement to stop water damage fast across Abuja.',
-      responseTime: 'Under 45 mins in Central Abuja',
+        'Thorough room-by-room sanitization, dusting, floor scrubbing, and hard-to-reach surface detailing for spotless living spaces.',
+      responseTime: 'Same-day or scheduled',
     },
     {
-      id: 'drain-clearing',
+      id: 'sofa-carpet-cleaning',
       number: '02',
-      title: 'Drain Cleaning & Blockage Removal',
-      category: 'Residential',
+      title: 'Sofa & Carpet Cleaning',
+      category: 'Deep Clean',
       summary:
-        'High-pressure drain clearing, grease trap descaling, and inspection camera diagnostics for kitchen, bathroom, and main sewer lines.',
-      responseTime: 'Same-day dispatch',
+        'Deep steam and upholstery extraction to lift stubborn stains, allergens, and odors from sofas, rugs, and carpets.',
+      responseTime: 'Fast-dry extraction',
     },
     {
-      id: 'complete-installations',
+      id: 'kitchen-bathroom-cleaning',
       number: '03',
-      title: 'Complete Plumbing Installations',
+      title: 'Kitchen & Bathroom Cleaning',
       category: 'Residential',
       summary:
-        'Full first-fix and second-fix piping for new builds and renovations, including concealed cisterns, mixers, and sanitary ware.',
+        'Intensive degreasing for kitchen hoods, tiles, and countertops plus descaling and sanitization for bathrooms and fixtures.',
+      responseTime: 'Eco-safe sanitization',
+    },
+    {
+      id: 'post-construction-cleaning',
+      number: '04',
+      title: 'Post-Construction Cleaning',
+      category: 'Deep Clean',
+      summary:
+        'Complete removal of paint spots, cement dust, stickers, and fine debris so newly built or renovated spaces shine.',
       responseTime: 'Scheduled project timeline',
     },
     {
-      id: 'borehole-tanks',
-      number: '04',
-      title: 'Borehole Pumps, Overhead Tanks & Filtration',
+      id: 'move-in-out-cleaning',
+      number: '05',
+      title: 'Move-In / Move-Out Cleaning',
       category: 'Residential',
       summary:
-        'Submersible pump servicing, float switch calibration, pressurized booster pumps, and whole-house sediment filtration setups.',
-      responseTime: 'Same-day dispatch',
+        'Top-to-bottom property refresh for homeowners, tenants, and landlords preparing a space for handover or move-in.',
+      responseTime: 'Flexible booking',
     },
     {
-      id: 'water-heaters',
-      number: '05',
-      title: 'Water Heater & Boiler Servicing',
-      category: 'Emergency',
-      summary:
-        'Thermostat diagnostics, heating element replacement, and pressure relief valve installation for electric and solar water heaters.',
-      responseTime: 'Same-day dispatch',
-    },
-    {
-      id: 'commercial-maintenance',
+      id: 'commercial-cleaning',
       number: '06',
-      title: 'Commercial Facility Plumbing',
+      title: 'Office & Commercial Cleaning',
       category: 'Commercial',
       summary:
-        'Preventive maintenance contracts for Abuja offices, hotels, clinics, and plazas with scheduled inspections and priority callouts.',
-      responseTime: 'Priority SLA support',
+        'Preventive and routine cleaning plans for offices, clinics, studios, and retail spaces with trained uniformed crews.',
+      responseTime: 'Custom recurring plans',
     },
   ];
 
   const BLOG_POSTS = [
     {
-      id: 'water-pressure-abuja',
-      category: 'Maintenance',
+      id: 'home-deep-clean-schedule',
+      category: 'Deep Cleaning',
       readTime: '4 min read',
       date: 'November 2026',
-      title: 'How to Fix Low Water Pressure in Multi-Storey Abuja Homes',
+      title: 'How Often Should You Schedule a Full Home Deep Clean?',
       excerpt:
-        'Undersized risers, sediment buildup, and failing check valves are the most common culprits behind weak upper-floor showers.',
+        'Routine sweeping keeps floors tidy, but hidden dust, grease buildup, and bathroom scale require periodic deep sanitization.',
       paragraphs: [
-        'Many homes across Wuse, Gwarinpa, and Maitama rely on overhead storage tanks feeding two or three floors below. When upper-floor taps slow to a trickle while ground-floor taps run strong, the issue is almost always static head loss combined with partially blocked distribution lines.',
-        'Before replacing fixtures, check the non-return valve near your booster pump and clean the mesh strainers built into angle valves and shower heads. Fine borehole silt gradually restricts flow inside 20mm risers.',
-        'Installing a properly sized variable-speed booster pump with a pressure vessel stabilizes flow across all bathrooms simultaneously without putting excessive strain on pipe joints.',
+        'Daily tidying handles visible clutter, yet fine dust settles along window tracks, ceiling fans, cabinet tops, and upholstery seams over time. Most busy households benefit from a full deep clean every three to six months.',
+        'High-traffic zones like kitchens and bathrooms accumulate grease and hard-water residue much faster. Targeting grout lines, exhaust hoods, and glass partitions keeps finishes looking new and prevents stubborn buildup.',
+        'Pairing quarterly home deep cleaning with seasonal sofa and carpet extraction maintains fresher indoor air quality all year round.',
       ],
     },
     {
-      id: 'concealed-pipe-leaks',
-      category: 'Diagnostics',
+      id: 'sofa-carpet-stain-care',
+      category: 'Upholstery Care',
       readTime: '5 min read',
       date: 'October 2026',
-      title: 'Early Signs of Concealed Wall & Slab Leaks Before Dampness Spreads',
+      title: 'Removing Tough Stains Without Damaging Sofa Fabrics & Rugs',
       excerpt:
-        'Catching hairline joint failures behind tiled walls early saves thousands in plaster, paint, and structural repairs.',
+        'Harsh scrubbing and excess water can set stains deeper or shrink delicate upholstery fibers—here is what works safely.',
       paragraphs: [
-        'Modern concealed plumbing keeps bathrooms sleek, but a loose threaded adapter or poorly fused PPR elbow behind tiles can drip quietly for weeks before blistering paint appears on the opposite wall.',
-        'Watch for an unexplained drop in your overhead tank level overnight when no fixtures are in use, warm spots on tiled floors along hot-water runs, or a faint musty smell near skirting boards.',
-        'Our Maiwanki technicians use acoustic and pressure-drop diagnostics to pinpoint the exact section of pipe so repairs require minimal wall opening.',
+        'When coffee, food, or ink spills onto a fabric sofa or woven rug, blotting gently from the outer edge inward prevents the stain from spreading into surrounding fibers.',
+        'Over-wetting cushions with household detergents often leaves soap residue that attracts even more dirt once dry. Fabric-specific pH-balanced solutions lift oils without fading colors.',
+        'Our Maiwanki Cleaning specialists use controlled low-moisture hot-water extraction to deep-clean upholstery while keeping drying times short.',
       ],
     },
     {
-      id: 'overhead-tank-care',
-      category: 'Water Quality',
+      id: 'post-construction-checklist',
+      category: 'Hygiene Tips',
       readTime: '3 min read',
       date: 'September 2026',
-      title: 'When to Flush Overhead Storage Tanks and Borehole Sediment Filters',
+      title: 'Post-Construction Dust Cleanup Checklist Before Moving In',
       excerpt:
-        'A six-month tank cleaning and cartridge schedule keeps residential water clear and protects bathroom mixers.',
+        'Fine plaster and cement dust lingers inside vents, hinges, and tracks long after contractors finish—prepare your home properly.',
       paragraphs: [
-        'During the shift between rainy and dry seasons in Abuja, groundwater mineral and silt levels fluctuate. Without regular flushing, sediment settles at the base of overhead tanks and enters household lines.',
-        'Draining and scrubbing storage tanks every six months—paired with inspecting float valves to prevent silent overflows—extends the lifespan of ceramic cartridge faucets and water heaters.',
-        'If you notice reduced flow right after a tank refill, sediment may have entered the main outlet screen. Call or WhatsApp Maiwanki on 0810555768 for a complete tank wash and line purge.',
+        'Renovation and new-build projects leave behind microscopic plaster dust, adhesive marks on glass, and paint specks on flooring that standard mopping only smears around.',
+        'An effective post-construction clean works strictly top-to-bottom: ceiling fixtures and vents first, followed by window frames, cabinetry interiors, and final floor polishing.',
+        'Book Maiwanki Cleaning on WhatsApp or call +92XXXXXXXXXX before moving furniture in so every room is spotless and ready from day one.',
       ],
     },
   ];
@@ -133,33 +133,33 @@
   const FAQS = [
     {
       id: 'areas-covered',
-      question: 'Which areas of Abuja does Maiwanki cover?',
+      question: 'What types of spaces does Maiwanki Cleaning cover?',
       answer:
-        'Our verified plumbing professionals operate across Abuja FCT, including Wuse, Wuse II, Maitama, Garki, Asokoro, Gwarinpa, Utako, Jabi, Jahi, Life Camp, Katampe, and Kubwa.',
+        'Our trained cleaning professionals serve residential homes, apartments, villas, offices, showrooms, and post-renovation properties across [City, Country].',
     },
     {
-      id: 'emergency-response',
-      question: 'How fast can you respond to an urgent plumbing emergency?',
+      id: 'working-hours',
+      question: 'What are your working hours and how fast can I book?',
       answer:
-        'We operate 24/7 for urgent burst pipes, major leaks, and blocked main drains. Call or WhatsApp 0810555768 anytime and our nearest Abuja dispatch technician is typically on site within 45 minutes.',
+        'We operate Mon–Sat 9am–8pm for scheduled and same-day cleaning visits. Call or WhatsApp +92XXXXXXXXXX during working hours to reserve your preferred slot.',
+    },
+    {
+      id: 'supplies-equipment',
+      question: 'Do you bring your own cleaning supplies and equipment?',
+      answer:
+        'Yes. Every Maiwanki Cleaning team arrives fully equipped with commercial vacuums, steam/extraction tools, microfiber kits, and surface-safe cleaning solutions.',
     },
     {
       id: 'upfront-pricing',
-      question: 'Do you provide a quote before starting the plumbing work?',
+      question: 'Do you provide a quote before starting the cleaning work?',
       answer:
-        'Yes. Whether you request a quote online or after an on-site inspection, you receive a clear breakdown of labor and materials before any work begins—no hidden charges.',
-    },
-    {
-      id: 'warranty',
-      question: 'Are Maiwanki repairs and installations guaranteed?',
-      answer:
-        'Every repair and new installation completed by Maiwanki carries a workmanship guarantee. We also use pressure-tested PPR, copper, and certified fittings built to last.',
+        'Yes. Whether you request a quote online or share photos on WhatsApp, you receive a clear upfront estimate based on property size and service scope—with no hidden fees.',
     },
     {
       id: 'book-service',
-      question: 'How do I book a plumber or request a quote?',
+      question: 'How do I book a cleaning service or request a quote?',
       answer:
-        'Click "Request a Quote" or the WhatsApp button anywhere on this page, or call us directly at 0810555768 for immediate scheduling.',
+        'Click "Request a Quote" or the WhatsApp button anywhere on this page, or call us directly at +92XXXXXXXXXX for fast scheduling.',
     },
   ];
 
@@ -170,8 +170,8 @@
     { id: 'blogs', label: 'Blogs' },
   ];
 
-  const SERVICE_CATEGORIES = ['All', 'Residential', 'Commercial', 'Emergency'];
-  const BLOG_CATEGORIES = ['All', 'Maintenance', 'Diagnostics', 'Water Quality'];
+  const SERVICE_CATEGORIES = ['All', 'Residential', 'Commercial', 'Deep Clean'];
+  const BLOG_CATEGORIES = ['All', 'Deep Cleaning', 'Upholstery Care', 'Hygiene Tips'];
 
   const ICONS = {
     phone: (cls = 'w-4 h-4') =>
@@ -218,7 +218,7 @@
     quoteSection: {
       fullName: '',
       phone: '',
-      district: 'Wuse & Wuse II',
+      district: BUSINESS_INFO.serviceAreas[0],
       service: SERVICES[0].title,
       details: '',
       submitted: false,
@@ -317,15 +317,15 @@
         <div class="hero-body container">
           <div class="hero-copy">
             <h1 class="hero-title font-display text-balance">
-              Plumbing Done
+              Spotless Spaces
               <br />
-              Right, Every Time
+              Cleaned, Every Time
             </h1>
 
             <p class="hero-subtitle">
-              Fast, dependable plumbing solutions for homes and businesses in Abuja.
-              From urgent repairs to complete system installations, Maiwanki
-              delivers expert workmanship with lasting results.
+              Fast, dependable cleaning solutions for homes and businesses. From
+              home deep cleaning to sofa, carpet, and post-construction care,
+              Maiwanki Cleaning delivers spotless results.
             </p>
 
             <div class="hero-actions">
@@ -380,24 +380,23 @@
         <div class="container">
           <div class="about-grid">
             <div class="about-left">
-              <p class="eyebrow">About Maiwanki</p>
+              <p class="eyebrow">About ${BUSINESS_INFO.name}</p>
               <h2 class="section-heading font-display text-balance">
-                Trusted Abuja Plumbing Craftsmanship Since Day One
+                Trusted Cleaning Care &amp; Craftsmanship Since Day One
               </h2>
               <p class="about-copy">
-                Based in Abuja, Maiwanki connects homeowners, facility managers, and commercial
-                developers with vetted, experienced plumbers. Whether you are dealing with an urgent
-                midnight burst pipe or planning a full multi-storey installation, our team arrives
-                equipped to solve it right the first time.
+                Serving ${BUSINESS_INFO.location}, ${BUSINESS_INFO.name} connects homeowners,
+                property managers, and commercial teams with vetted, trained cleaners. Whether you
+                need a full home deep clean, sofa extraction, or post-construction care, our crew
+                arrives ready to deliver.
               </p>
 
               ${
                 showExtended
                   ? `
                 <p class="about-copy-extended">
-                  Every callout starts with clear communication and pressure-tested materials—PPR,
-                  copper, and commercial-grade valves—backed by a workmanship guarantee across all
-                  Federal Capital Territory districts.
+                  Every visit starts with transparent pricing and surface-safe cleaning solutions—for
+                  kitchens, bathrooms, upholstery, and floors—backed by a thorough quality check.
                 </p>
               `
                   : ''
@@ -414,7 +413,7 @@
                   class="btn-whatsapp-inline"
                 >
                   ${ICONS.whatsapp(16)}
-                  <span>WhatsApp 0810555768</span>
+                  <span>WhatsApp ${BUSINESS_INFO.phone}</span>
                 </a>
                 <a href="tel:${BUSINESS_INFO.phone}" class="inline-phone-link">
                   <span style="color:#D4960D;display:inline-flex">${ICONS.phone('w-4 h-4')}</span>
@@ -427,26 +426,26 @@
               <div class="about-cards">
                 <div class="about-card">
                   ${ICONS.shield}
-                  <h3 class="about-card-title font-display">Verified Local Technicians</h3>
+                  <h3 class="about-card-title font-display">Verified Local Cleaners</h3>
                   <p class="about-card-desc">
-                    Every Maiwanki specialist is background-checked, technically tested, and trained in
-                    modern PPR, copper, and concealed sanitary systems.
+                    Every ${BUSINESS_INFO.name} specialist is background-checked, trained, and
+                    equipped for deep cleaning, upholstery care, and post-construction work.
                   </p>
                 </div>
 
                 <div class="about-card">
                   ${ICONS.clock}
-                  <h3 class="about-card-title font-display">24/7 Abuja Emergency Dispatch</h3>
+                  <h3 class="about-card-title font-display">${BUSINESS_INFO.workingHours} Availability</h3>
                   <p class="about-card-desc">
-                    Rapid callout teams stationed across Wuse, Maitama, Garki, Asokoro, and Gwarinpa
-                    mean help reaches you fast when water cannot wait.
+                    Reliable, punctual cleaning crews ready across ${BUSINESS_INFO.location} so
+                    your home or workspace stays spotless on your schedule.
                   </p>
                 </div>
 
                 <div class="about-card about-card-wide">
                   <div class="about-districts-head">
                     ${ICONS.mapPin(16)}
-                    <h3 class="font-display">Active Service Districts Across FCT Abuja</h3>
+                    <h3 class="font-display">Spaces &amp; Properties We Clean</h3>
                   </div>
                   <p class="about-card-desc">
                     ${BUSINESS_INFO.serviceAreas.join(' · ')}
@@ -473,11 +472,11 @@
             <div class="section-header-copy">
               <p class="eyebrow">Our Services</p>
               <h2 class="section-heading font-display text-balance">
-                Complete Plumbing Solutions for Every Property
+                Complete Cleaning Solutions for Every Property
               </h2>
             </div>
 
-            <div class="filter-tablist" role="tablist" aria-label="Filter plumbing services">
+            <div class="filter-tablist" role="tablist" aria-label="Filter cleaning services">
               ${SERVICE_CATEGORIES.map((cat) => {
                 const active = state.serviceCategory === cat;
                 return `
@@ -552,16 +551,16 @@
         <div class="container">
           <div class="section-header-row">
             <div class="section-header-copy">
-              <p class="eyebrow">Plumbing Journal</p>
+              <p class="eyebrow">Cleaning Journal</p>
               <h2 class="section-heading font-display text-balance">
-                Practical Maintenance Guides for Abuja Homes
+                Practical Cleaning Guides for Spotless Homes
               </h2>
             </div>
 
             ${
               showFilter
                 ? `
-              <div class="filter-tablist filter-tablist-muted" role="tablist" aria-label="Filter plumbing articles">
+              <div class="filter-tablist filter-tablist-muted" role="tablist" aria-label="Filter cleaning articles">
                 ${BLOG_CATEGORIES.map((cat) => {
                   const active = state.blogCategory === cat;
                   return `
@@ -616,7 +615,7 @@
               ? `
             <div class="section-center-cta section-center-cta-lg">
               <button type="button" class="btn-outline-pill" data-nav="blogs">
-                Visit Plumbing Blog Page
+                Visit Cleaning Blog Page
               </button>
             </div>
           `
@@ -638,8 +637,8 @@
                 Frequently Asked Questions
               </h2>
               <p class="faq-intro">
-                Answers on response times, Abuja districts covered, pricing transparency, and how to
-                schedule a Maiwanki plumber.
+                Answers on booking times, areas covered, cleaning supplies, pricing transparency, and
+                scheduling with ${BUSINESS_INFO.name}.
               </p>
             </div>
 
@@ -680,11 +679,11 @@
               <div>
                 <p class="eyebrow">Request a Quote</p>
                 <h2 class="section-heading font-display text-balance">
-                  Need a Plumber in Abuja Today?
+                  Need Professional Cleaners Today?
                 </h2>
                 <p class="quote-desc">
-                  Share your location and plumbing issue for an upfront estimate, or message us
-                  instantly on WhatsApp for 24/7 dispatch.
+                  Share your property details and cleaning needs for an upfront estimate, or message
+                  us on WhatsApp (${BUSINESS_INFO.workingHours}).
                 </p>
               </div>
 
@@ -698,7 +697,7 @@
                   <span class="quote-loc-badge">
                     <svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
                   </span>
-                  <span>${BUSINESS_INFO.location} · Serving all FCT Districts</span>
+                  <span>${BUSINESS_INFO.location} · ${BUSINESS_INFO.workingHours}</span>
                 </div>
 
                 <div style="padding-top:0.5rem">
@@ -725,9 +724,9 @@
                     <h3 class="submitted-title font-display">Quote Request Received</h3>
                     <p class="submitted-desc">
                       Thank you, <strong style="color:#171717">${escapeHtml(q.fullName)}</strong>.
-                      Our Abuja dispatch coordinator will contact
+                      Our scheduling coordinator will contact
                       <strong class="tabular-nums" style="color:#171717">${escapeHtml(q.phone)}</strong>
-                      shortly regarding ${escapeHtml(q.service)} in ${escapeHtml(q.district)}.
+                      shortly regarding ${escapeHtml(q.service)} for ${escapeHtml(q.district)}.
                     </p>
                     <button type="button" class="btn-dark-pill" data-reset-quote-section>
                       Submit Another Request
@@ -744,7 +743,7 @@
                           name="fullName"
                           type="text"
                           value="${escapeHtml(q.fullName)}"
-                          placeholder="e.g. Ibrahim Musa"
+                          placeholder="e.g. Ali Hassan"
                           class="form-input"
                         />
                       </div>
@@ -755,7 +754,7 @@
                           name="phone"
                           type="tel"
                           value="${escapeHtml(q.phone)}"
-                          placeholder="e.g. 0810555768"
+                          placeholder="e.g. +92XXXXXXXXXX"
                           class="form-input tabular-nums"
                         />
                       </div>
@@ -763,7 +762,7 @@
 
                     <div class="form-row-2">
                       <div>
-                        <label for="quote-district" class="form-label">Abuja Location</label>
+                        <label for="quote-district" class="form-label">Property Type</label>
                         <select id="quote-district" name="district" class="form-input">
                           ${BUSINESS_INFO.serviceAreas
                             .map(
@@ -789,12 +788,12 @@
                     </div>
 
                     <div>
-                      <label for="quote-details" class="form-label">Project or Issue Details</label>
+                      <label for="quote-details" class="form-label">Cleaning Details</label>
                       <textarea
                         id="quote-details"
                         name="details"
                         rows="3"
-                        placeholder="Briefly describe the leak, installation, or plumbing issue..."
+                        placeholder="Briefly describe the rooms, upholstery, or cleaning service needed..."
                         class="form-input"
                       >${escapeHtml(q.details)}</textarea>
                     </div>
@@ -820,9 +819,9 @@
       return `
         ${renderPageBanner({
           eyebrow: 'Services',
-          title: 'Plumbing Services Built for Abuja Homes & Businesses',
+          title: 'Cleaning Services Built for Homes & Workspaces',
           description:
-            'From urgent 45-minute emergency callouts to full multi-storey PPR installations and borehole pump maintenance.',
+            'From home deep cleaning and sofa extraction to kitchen, bathroom, and post-construction detailing.',
         })}
         ${renderServicesSection(false)}
         ${renderFaqSection()}
@@ -834,9 +833,9 @@
       return `
         ${renderPageBanner({
           eyebrow: 'About Us',
-          title: "Meet Maiwanki — Abuja's Dependable Plumbing Specialists",
+          title: 'Meet Maiwanki Cleaning — Reliable Cleaning Specialists',
           description:
-            'Our verified technicians deliver clean, pressure-tested plumbing workmanship across every major FCT district.',
+            'Our verified cleaners deliver spotless, checklist-driven care for homes, offices, and renovated spaces.',
         })}
         ${renderAboutSection(true)}
         ${renderFaqSection()}
@@ -848,9 +847,9 @@
       return `
         ${renderPageBanner({
           eyebrow: 'Blogs',
-          title: 'Plumbing Guides, Diagnostics & Maintenance Tips',
+          title: 'Cleaning Guides, Upholstery Care & Hygiene Tips',
           description:
-            'Practical advice from our Abuja engineering team on water pressure, concealed leak detection, and borehole filtration.',
+            'Practical advice from the Maiwanki Cleaning team on deep cleaning schedules, stain removal, and post-renovation dust cleanup.',
         })}
         ${renderBlogsSection(true, false)}
         ${renderQuoteSection()}
@@ -891,7 +890,7 @@
           </div>
           <div class="modal-blog-footer">
             <span style="font-size:0.875rem;font-weight:500;color:#525252">
-              Need help with this issue in Abuja?
+              Need help booking a cleaning service?
             </span>
             <a
               href="${BUSINESS_INFO.whatsappUrl}"
@@ -935,9 +934,9 @@
                 Request Submitted
               </h4>
               <p style="margin-top:0.5rem;font-size:0.875rem;line-height:1.625;color:#525252">
-                Thank you, ${escapeHtml(qm.fullName)}. A Maiwanki specialist in Abuja will reach out to
+                Thank you, ${escapeHtml(qm.fullName)}. A ${BUSINESS_INFO.name} coordinator will reach out to
                 <strong class="tabular-nums" style="color:#171717">${escapeHtml(qm.phone)}</strong> shortly.
-                For urgent issues, call
+                For quick booking, call
                 <a href="tel:${BUSINESS_INFO.phone}" class="tabular-nums" style="font-weight:600;color:#0a0a0a;text-decoration:underline">${BUSINESS_INFO.phone}</a>.
               </p>
               <button type="button" class="btn-dark-pill" data-close-quote-modal>Done</button>
@@ -965,12 +964,12 @@
                     name="phone"
                     type="tel"
                     value="${escapeHtml(qm.phone)}"
-                    placeholder="0810555768"
+                    placeholder="+92XXXXXXXXXX"
                     class="form-input tabular-nums"
                   />
                 </div>
                 <div>
-                  <label for="modal-district" class="form-label">Abuja District</label>
+                  <label for="modal-district" class="form-label">Property Type</label>
                   <select id="modal-district" name="district" class="form-input">
                     ${BUSINESS_INFO.serviceAreas
                       .map(
@@ -1002,7 +1001,7 @@
                   id="modal-details"
                   name="details"
                   rows="2"
-                  placeholder="Describe what needs fixing or installing..."
+                  placeholder="Describe rooms, sofa/carpet count, or cleaning needs..."
                   class="form-input"
                 >${escapeHtml(qm.details)}</textarea>
               </div>

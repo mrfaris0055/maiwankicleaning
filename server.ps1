@@ -69,8 +69,11 @@ public static class StaticFileServer
             if (ext == ".html" || ext == ".htm") contentType = "text/html; charset=utf-8";
             else if (ext == ".jpg" || ext == ".jpeg") contentType = "image/jpeg";
             else if (ext == ".png") contentType = "image/png";
+            else if (ext == ".svg") contentType = "image/svg+xml";
             else if (ext == ".css") contentType = "text/css; charset=utf-8";
             else if (ext == ".js") contentType = "application/javascript; charset=utf-8";
+            else if (ext == ".txt") contentType = "text/plain; charset=utf-8";
+            else if (ext == ".xml") contentType = "application/xml; charset=utf-8";
 
             byte[] data = File.ReadAllBytes(targetPath);
             ctx.Response.StatusCode = 200;
