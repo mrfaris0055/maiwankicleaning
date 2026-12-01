@@ -4,162 +4,199 @@
   const VALID_PAGES = ['home', 'services', 'about', 'blogs'];
 
   const BUSINESS_INFO = {
+    legalName: 'Maiwanki Cleaning & Facility Management Services Ltd',
     name: 'Maiwanki Cleaning',
-    phone: '+92XXXXXXXXXX',
-    whatsappNumber: '92XXXXXXXXXX',
+    phone: '+234 810 555 5768',
+    phoneHref: '+2348105555768',
+    altPhone: '+234 810 333 3143',
+    altPhoneHref: '+2348103333143',
+    whatsappNumber: '2348105555768',
     whatsappUrl:
-      'https://wa.me/92XXXXXXXXXX?text=Hello%20Maiwanki%20Cleaning%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service.',
-    location: '[City, Country]',
-    workingHours: 'Mon–Sat 9am–8pm',
+      'https://wa.me/2348105555768?text=Hello%20Maiwanki%20Cleaning%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service.',
+    email: 'maiwankicleaning@gmail.com',
+    location: 'Off Lugbe Express Way, Abuja, Nigeria',
+    shortLocation: 'Abuja & Kano',
+    workingHours: 'Hours: TBD',
+    instagramUrl: 'https://instagram.com/maiwankicleaning',
+    facebookUrl: 'https://facebook.com/Maiwankicleaning',
     serviceAreas: [
-      'Residential Homes',
-      'Apartments & Condos',
-      'Villas & Townhouses',
-      'Offices & Workspaces',
-      'Retail & Showrooms',
-      'Post-Renovation Sites',
+      'Lugbe & Airport Road, Abuja',
+      'Wuse, Maitama & Garki, Abuja',
+      'Asokoro, Gwarinpa & Jabi, Abuja',
+      'Kano (Scheduled Bookings)',
     ],
   };
 
-  const HERO_STATS = [
-    { value: '10,000+', label: 'Spaces Cleaned & Restored' },
-    { value: '500+', label: 'Verified Cleaning Specialists' },
-    { value: 'Mon–Sat', label: '9am–8pm Reliable Scheduling' },
-    { value: '98%', label: 'Customer Satisfaction Rating' },
+  /* Client-confirmed highlights only — no invented statistics */
+  const HERO_HIGHLIGHTS = [
+    { value: 'Abuja & Kano', label: 'Off Lugbe Express Way & Kano Bookings' },
+    { value: 'Home & Office', label: 'Residential & Commercial Cleaning' },
+    { value: 'Carpet & Sofa', label: 'Deep Upholstery & Fabric Care' },
+    { value: 'Fumigation', label: 'Targeted Pest Control Services' },
   ];
 
   const SERVICES = [
     {
-      id: 'home-deep-cleaning',
+      id: 'carpet-upholstery',
       number: '01',
-      title: 'Home Deep Cleaning',
-      category: 'Residential',
+      title: 'Carpet and Upholstery Cleaning',
+      category: 'Carpet & Upholstery',
       summary:
-        'Thorough room-by-room sanitization, dusting, floor scrubbing, and hard-to-reach surface detailing for spotless living spaces.',
-      responseTime: 'Same-day or scheduled',
+        'Deep extraction and stain treatment for carpets, fabric sofas, dining chairs, and rugs to lift embedded dust and odors.',
+      responseTime: 'Abuja & Kano',
     },
     {
-      id: 'sofa-carpet-cleaning',
+      id: 'home-cleaning',
       number: '02',
-      title: 'Sofa & Carpet Cleaning',
-      category: 'Deep Clean',
+      title: 'Home and Commercial Cleaning',
+      category: 'Home & Commercial',
       summary:
-        'Deep steam and upholstery extraction to lift stubborn stains, allergens, and odors from sofas, rugs, and carpets.',
-      responseTime: 'Fast-dry extraction',
+        'Thorough residential and commercial cleaning for apartments, houses, offices, and facility spaces with trained staff.',
+      responseTime: 'Abuja & Kano',
     },
     {
-      id: 'kitchen-bathroom-cleaning',
+      id: 'fumigation-pest',
       number: '03',
-      title: 'Kitchen & Bathroom Cleaning',
-      category: 'Residential',
+      title: 'Fumigation and Pest Control',
+      category: 'Fumigation',
       summary:
-        'Intensive degreasing for kitchen hoods, tiles, and countertops plus descaling and sanitization for bathrooms and fixtures.',
-      responseTime: 'Eco-safe sanitization',
+        'Targeted indoor and perimeter fumigation and pest control treatments for homes, offices, warehouses, and compounds.',
+      responseTime: 'Abuja & Kano',
     },
     {
-      id: 'post-construction-cleaning',
+      id: 'sofa-mattress-care',
       number: '04',
-      title: 'Post-Construction Cleaning',
-      category: 'Deep Clean',
+      title: 'Sofa, Rug & Mattress Extraction',
+      category: 'Carpet & Upholstery',
       summary:
-        'Complete removal of paint spots, cement dust, stickers, and fine debris so newly built or renovated spaces shine.',
-      responseTime: 'Scheduled project timeline',
+        'Fabric-safe upholstery refresh designed to remove surface spots, allergens, and buildup from lounges and bedrooms.',
+      responseTime: 'Scheduled visit',
     },
     {
-      id: 'move-in-out-cleaning',
+      id: 'facility-management',
       number: '05',
-      title: 'Move-In / Move-Out Cleaning',
-      category: 'Residential',
+      title: 'Facility & Office Cleaning Plans',
+      category: 'Home & Commercial',
       summary:
-        'Top-to-bottom property refresh for homeowners, tenants, and landlords preparing a space for handover or move-in.',
-      responseTime: 'Flexible booking',
+        'Ongoing cleaning and facility upkeep for Abuja workplaces, plazas, clinics, and commercial buildings.',
+      responseTime: 'Custom schedule',
     },
     {
-      id: 'commercial-cleaning',
+      id: 'post-renovation-clean',
       number: '06',
-      title: 'Office & Commercial Cleaning',
-      category: 'Commercial',
+      title: 'Deep Move-In & Post-Renovation Cleaning',
+      category: 'Home & Commercial',
       summary:
-        'Preventive and routine cleaning plans for offices, clinics, studios, and retail spaces with trained uniformed crews.',
-      responseTime: 'Custom recurring plans',
+        'Detailed dust removal, floor scrubbing, kitchen and bathroom wipe-downs, and fumigation prep before move-in.',
+      responseTime: 'Abuja & Kano',
     },
+  ];
+
+  const HOW_IT_WORKS_STEPS = [
+    {
+      number: '01',
+      title: 'Request a Quote',
+      description:
+        'Select your service and area in our quick quote form or message us directly on WhatsApp at +234 810 555 5768.',
+    },
+    {
+      number: '02',
+      title: 'Confirm Your Booking',
+      description:
+        'We review your home, office, upholstery, or fumigation scope and confirm a convenient appointment time in Abuja or Kano.',
+    },
+    {
+      number: '03',
+      title: 'Spotless Delivery',
+      description:
+        'Our Maiwanki Cleaning team arrives equipped to clean, treat upholstery, or fumigate your space with care.',
+    },
+  ];
+
+  /* Client-confirmed trust items only — unconfirmed claims flagged for client confirmation */
+  const TRUST_ITEMS = [
+    { label: 'Abuja & Kano Bookings', icon: 'mapPin' },
+    { label: 'Home, Office & Facility Care', icon: 'shield' },
+    { label: 'Carpet, Sofa & Fumigation', icon: 'sparkles' },
+    { label: 'Direct Phone & WhatsApp', icon: 'phone' },
   ];
 
   const BLOG_POSTS = [
     {
-      id: 'home-deep-clean-schedule',
-      category: 'Deep Cleaning',
+      id: 'carpet-upholstery-care',
+      category: 'Upholstery Care',
       readTime: '4 min read',
       date: 'November 2026',
-      title: 'How Often Should You Schedule a Full Home Deep Clean?',
+      title: 'How to Keep Carpets and Sofas Fresh Between Deep Cleanings',
       excerpt:
-        'Routine sweeping keeps floors tidy, but hidden dust, grease buildup, and bathroom scale require periodic deep sanitization.',
+        'Regular vacuuming, prompt spill blotting, and periodic professional extraction keep upholstery looking clean longer.',
       paragraphs: [
-        'Daily tidying handles visible clutter, yet fine dust settles along window tracks, ceiling fans, cabinet tops, and upholstery seams over time. Most busy households benefit from a full deep clean every three to six months.',
-        'High-traffic zones like kitchens and bathrooms accumulate grease and hard-water residue much faster. Targeting grout lines, exhaust hoods, and glass partitions keeps finishes looking new and prevents stubborn buildup.',
-        'Pairing quarterly home deep cleaning with seasonal sofa and carpet extraction maintains fresher indoor air quality all year round.',
+        'Daily foot traffic and fine dust along busy routes like Lugbe Express Way quickly settle deep into carpet fibers and sofa cushions.',
+        'Blotting spills early instead of scrubbing protects fabric weave and prevents stains from setting deeper into foam padding.',
+        'Scheduling Carpet and Upholstery Cleaning with Maiwanki Cleaning restores freshness across living rooms, offices, and waiting areas.',
       ],
     },
     {
-      id: 'sofa-carpet-stain-care',
-      category: 'Upholstery Care',
+      id: 'home-commercial-checklist',
+      category: 'Cleaning Tips',
       readTime: '5 min read',
       date: 'October 2026',
-      title: 'Removing Tough Stains Without Damaging Sofa Fabrics & Rugs',
+      title: 'Preparing Your Home or Office for a Full Deep Cleaning Session',
       excerpt:
-        'Harsh scrubbing and excess water can set stains deeper or shrink delicate upholstery fibers—here is what works safely.',
+        'Clearing small items and flagging priority rooms helps our cleaning team work faster and reach every corner.',
       paragraphs: [
-        'When coffee, food, or ink spills onto a fabric sofa or woven rug, blotting gently from the outer edge inward prevents the stain from spreading into surrounding fibers.',
-        'Over-wetting cushions with household detergents often leaves soap residue that attracts even more dirt once dry. Fabric-specific pH-balanced solutions lift oils without fading colors.',
-        'Our Maiwanki Cleaning specialists use controlled low-moisture hot-water extraction to deep-clean upholstery while keeping drying times short.',
+        'Whether booking a residence in Abuja or a commercial space in Kano, clearing desk surfaces and fragile items lets cleaners focus directly on deep surface care.',
+        'Pointing out high-touch fixtures, kitchen grease zones, or guest restrooms ensures your priorities are handled first.',
+        'Reach Maiwanki Cleaning on +234 810 555 5768 or maiwankicleaning@gmail.com to arrange a tailored checklist.',
       ],
     },
     {
-      id: 'post-construction-checklist',
-      category: 'Hygiene Tips',
+      id: 'fumigation-preparation',
+      category: 'Pest Control',
       readTime: '3 min read',
       date: 'September 2026',
-      title: 'Post-Construction Dust Cleanup Checklist Before Moving In',
+      title: 'Simple Steps Before and After Fumigation & Pest Control',
       excerpt:
-        'Fine plaster and cement dust lingers inside vents, hinges, and tracks long after contractors finish—prepare your home properly.',
+        'Covering food items, clearing perimeter corners, and airing rooms afterward keeps treatments safe and effective.',
       paragraphs: [
-        'Renovation and new-build projects leave behind microscopic plaster dust, adhesive marks on glass, and paint specks on flooring that standard mopping only smears around.',
-        'An effective post-construction clean works strictly top-to-bottom: ceiling fixtures and vents first, followed by window frames, cabinetry interiors, and final floor polishing.',
-        'Book Maiwanki Cleaning on WhatsApp or call +92XXXXXXXXXX before moving furniture in so every room is spotless and ready from day one.',
+        'Before a fumigation appointment, seal dry food containers, clear under-sink cabinets, and ensure access to dark storage corners.',
+        'Allowing recommended ventilation time after treatment ensures kitchens, bedrooms, and office spaces are comfortable before re-entry.',
+        'Message Maiwanki Cleaning on WhatsApp (+234 810 555 5768) to coordinate fumigation alongside deep cleaning.',
       ],
     },
   ];
 
+  /* Native <details>/<summary> FAQ items covering pricing, booking time, products, service areas, cancellation */
   const FAQS = [
     {
-      id: 'areas-covered',
-      question: 'What types of spaces does Maiwanki Cleaning cover?',
+      id: 'pricing',
+      question: 'How is pricing calculated for cleaning and fumigation?',
       answer:
-        'Our trained cleaning professionals serve residential homes, apartments, villas, offices, showrooms, and post-renovation properties across [City, Country].',
+        'Pricing depends on the service (Home & Commercial Cleaning, Carpet & Upholstery Cleaning, or Fumigation & Pest Control) and the size of your space. Share your details on the quote form or WhatsApp for a clear upfront estimate.',
     },
     {
-      id: 'working-hours',
-      question: 'What are your working hours and how fast can I book?',
+      id: 'booking-time',
+      question: 'When can I book and how much notice do you need?',
       answer:
-        'We operate Mon–Sat 9am–8pm for scheduled and same-day cleaning visits. Call or WhatsApp +92XXXXXXXXXX during working hours to reserve your preferred slot.',
+        'You can request a booking anytime via WhatsApp (+234 810 555 5768) or email (maiwankicleaning@gmail.com). Advance scheduling is recommended for Kano visits and large commercial projects.',
     },
     {
-      id: 'supplies-equipment',
-      question: 'Do you bring your own cleaning supplies and equipment?',
+      id: 'products-used',
+      question: 'What cleaning equipment and products do you use?',
       answer:
-        'Yes. Every Maiwanki Cleaning team arrives fully equipped with commercial vacuums, steam/extraction tools, microfiber kits, and surface-safe cleaning solutions.',
+        'Our team uses upholstery-safe cleaners, commercial extraction machines, and targeted pest-control treatments matched to each surface type. Let us know about any sensitivities when booking.',
     },
     {
-      id: 'upfront-pricing',
-      question: 'Do you provide a quote before starting the cleaning work?',
+      id: 'service-areas',
+      question: 'Which areas do you cover?',
       answer:
-        'Yes. Whether you request a quote online or share photos on WhatsApp, you receive a clear upfront estimate based on property size and service scope—with no hidden fees.',
+        'We are based Off Lugbe Express Way in Abuja, Nigeria, serving residential and commercial clients across Abuja, and we also take bookings in Kano.',
     },
     {
-      id: 'book-service',
-      question: 'How do I book a cleaning service or request a quote?',
+      id: 'cancellation',
+      question: 'What is your rescheduling or cancellation policy?',
       answer:
-        'Click "Request a Quote" or the WhatsApp button anywhere on this page, or call us directly at +92XXXXXXXXXX for fast scheduling.',
+        'If your plans change, please call +234 810 555 5768 or message us on WhatsApp as early as possible before your scheduled visit so we can adjust your booking.',
     },
   ];
 
@@ -170,25 +207,25 @@
     { id: 'blogs', label: 'Blogs' },
   ];
 
-  const SERVICE_CATEGORIES = ['All', 'Residential', 'Commercial', 'Deep Clean'];
-  const BLOG_CATEGORIES = ['All', 'Deep Cleaning', 'Upholstery Care', 'Hygiene Tips'];
+  const SERVICE_CATEGORIES = ['All', 'Home & Commercial', 'Carpet & Upholstery', 'Fumigation'];
+  const BLOG_CATEGORIES = ['All', 'Cleaning Tips', 'Upholstery Care', 'Pest Control'];
 
   const ICONS = {
     phone: (cls = 'w-4 h-4') =>
       `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
-    phoneFilled: () =>
-      `<svg style="width:14px;height:14px;fill:#0a0a0a;stroke:#0a0a0a" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
+    mail: `<svg style="width:16px;height:16px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
     menu: `<svg style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>`,
     close: `<svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`,
     closeLg: `<svg style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`,
-    shield: `<svg style="width:20px;height:20px;color:#D4960D" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>`,
-    clock: `<svg style="width:20px;height:20px;color:#D4960D" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+    shield: `<svg style="width:20px;height:20px;color:#D4960D;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>`,
+    clock: `<svg style="width:20px;height:20px;color:#D4960D;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+    sparkles: `<svg style="width:20px;height:20px;color:#D4960D;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>`,
+    clipboard: `<svg style="width:20px;height:20px;color:#D4960D;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>`,
     mapPin: (size = 16) =>
       `<svg style="width:${size}px;height:${size}px;color:#D4960D;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>`,
     arrowUpRight: `<svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>`,
     arrowRight: `<svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`,
-    chevronDown: (isOpen) =>
-      `<svg class="faq-chevron${isOpen ? ' is-open' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`,
+    chevronDown: `<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`,
     checkCircle: `<svg style="width:40px;height:40px;color:#059669" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>`,
     whatsapp: (size = 16) =>
       `<svg style="width:${size}px;height:${size}px;flex-shrink:0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.41Z"/></svg>`,
@@ -203,6 +240,17 @@
       .replace(/'/g, '&#39;');
   }
 
+  function buildWhatsAppQuoteUrl({ fullName, service, area, phone }) {
+    const message = [
+      `Hello ${BUSINESS_INFO.name}, I would like to book a cleaning service.`,
+      `Name: ${fullName.trim()}`,
+      `Service: ${service}`,
+      `Area: ${area}`,
+      `Phone: ${phone.trim()}`,
+    ].join('\n');
+    return `https://wa.me/${BUSINESS_INFO.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  }
+
   function getInitialPage() {
     const hash = window.location.hash.replace('#', '');
     return VALID_PAGES.includes(hash) ? hash : 'home';
@@ -213,25 +261,24 @@
     mobileMenuOpen: false,
     serviceCategory: 'All',
     blogCategory: 'All',
-    openFaqId: FAQS[0].id,
     selectedService: SERVICES[0].title,
     quoteSection: {
       fullName: '',
       phone: '',
-      district: BUSINESS_INFO.serviceAreas[0],
+      area: BUSINESS_INFO.serviceAreas[0],
       service: SERVICES[0].title,
-      details: '',
       submitted: false,
+      waHref: BUSINESS_INFO.whatsappUrl,
       error: '',
     },
     quoteModal: {
       open: false,
       fullName: '',
       phone: '',
-      district: BUSINESS_INFO.serviceAreas[0],
+      area: BUSINESS_INFO.serviceAreas[0],
       service: SERVICES[0].title,
-      details: '',
       submitted: false,
+      waHref: BUSINESS_INFO.whatsappUrl,
       error: '',
     },
     selectedBlogPost: null,
@@ -261,15 +308,15 @@
                 `;
               }).join('')}
             </nav>
-            <button type="button" class="nav-quote-btn" data-open-quote="">
+            <a href="#quote" class="nav-quote-btn">
               Request a Quote
-            </button>
+            </a>
           </div>
 
           <div class="mobile-controls">
-            <button type="button" class="mobile-quote-btn" data-open-quote="">
+            <a href="#quote" class="mobile-quote-btn">
               Request a Quote
-            </button>
+            </a>
             <button
               type="button"
               class="mobile-menu-toggle"
@@ -323,15 +370,15 @@
             </h1>
 
             <p class="hero-subtitle">
-              Fast, dependable cleaning solutions for homes and businesses. From
-              home deep cleaning to sofa, carpet, and post-construction care,
-              Maiwanki Cleaning delivers spotless results.
+              Reliable carpet and upholstery cleaning, home and commercial cleaning,
+              and fumigation across Abuja and Kano by Maiwanki Cleaning &amp; Facility
+              Management Services Ltd.
             </p>
 
             <div class="hero-actions">
-              <button type="button" class="btn-amber" data-open-quote="">
+              <a href="#quote" class="btn-amber">
                 Request a Quote
-              </button>
+              </a>
               <a
                 href="${BUSINESS_INFO.whatsappUrl}"
                 target="_blank"
@@ -347,10 +394,10 @@
 
         <div class="hero-stats-wrap container">
           <div class="hero-stats-grid">
-            ${HERO_STATS.map(
+            ${HERO_HIGHLIGHTS.map(
               (stat) => `
               <div class="hero-stat-item">
-                <div class="hero-stat-value font-display tabular-nums">${stat.value}</div>
+                <div class="hero-stat-value font-display">${stat.value}</div>
                 <div class="hero-stat-label">${stat.label}</div>
               </div>
             `
@@ -366,7 +413,7 @@
       <section class="page-banner">
         ${renderHeaderNav()}
         <div class="page-banner-body container">
-          <p class="page-banner-eyebrow">${eyebrow} · ${BUSINESS_INFO.location}</p>
+          <p class="page-banner-eyebrow">${eyebrow} · ${BUSINESS_INFO.shortLocation}</p>
           <h1 class="page-banner-title font-display text-balance">${title}</h1>
           <p class="page-banner-desc">${description}</p>
         </div>
@@ -377,35 +424,35 @@
   function renderAboutSection(showExtended = false) {
     return `
       <section id="about" class="section-white">
-        <div class="container">
+        <div class="container reveal-on-scroll">
           <div class="about-grid">
             <div class="about-left">
               <p class="eyebrow">About ${BUSINESS_INFO.name}</p>
               <h2 class="section-heading font-display text-balance">
-                Trusted Cleaning Care &amp; Craftsmanship Since Day One
+                ${BUSINESS_INFO.legalName}
               </h2>
               <p class="about-copy">
-                Serving ${BUSINESS_INFO.location}, ${BUSINESS_INFO.name} connects homeowners,
-                property managers, and commercial teams with vetted, trained cleaners. Whether you
-                need a full home deep clean, sofa extraction, or post-construction care, our crew
-                arrives ready to deliver.
+                Located at ${BUSINESS_INFO.location}, ${BUSINESS_INFO.name} provides carpet and
+                upholstery cleaning, home and commercial cleaning, and fumigation and pest control
+                across Abuja—and also takes scheduled bookings in Kano.
               </p>
 
               ${
                 showExtended
                   ? `
                 <p class="about-copy-extended">
-                  Every visit starts with transparent pricing and surface-safe cleaning solutions—for
-                  kitchens, bathrooms, upholstery, and floors—backed by a thorough quality check.
+                  Contact our team directly by phone (+234 810 555 5768 or +234 810 333 3143),
+                  WhatsApp, or email at ${BUSINESS_INFO.email} to arrange residential or commercial
+                  cleaning tailored to your property.
                 </p>
               `
                   : ''
               }
 
               <div class="about-actions">
-                <button type="button" class="btn-amber btn-amber-sm" data-open-quote="">
+                <a href="#quote" class="btn-amber btn-amber-sm">
                   Request a Quote
-                </button>
+                </a>
                 <a
                   href="${BUSINESS_INFO.whatsappUrl}"
                   target="_blank"
@@ -415,7 +462,7 @@
                   ${ICONS.whatsapp(16)}
                   <span>WhatsApp ${BUSINESS_INFO.phone}</span>
                 </a>
-                <a href="tel:${BUSINESS_INFO.phone}" class="inline-phone-link">
+                <a href="tel:${BUSINESS_INFO.phoneHref}" class="inline-phone-link">
                   <span style="color:#D4960D;display:inline-flex">${ICONS.phone('w-4 h-4')}</span>
                   <span class="tabular-nums">${BUSINESS_INFO.phone}</span>
                 </a>
@@ -426,29 +473,29 @@
               <div class="about-cards">
                 <div class="about-card">
                   ${ICONS.shield}
-                  <h3 class="about-card-title font-display">Verified Local Cleaners</h3>
+                  <h3 class="about-card-title font-display">Cleaning &amp; Facility Care</h3>
                   <p class="about-card-desc">
-                    Every ${BUSINESS_INFO.name} specialist is background-checked, trained, and
-                    equipped for deep cleaning, upholstery care, and post-construction work.
+                    Dedicated residential and commercial cleaning, deep carpet and upholstery care,
+                    and targeted fumigation and pest control services.
                   </p>
                 </div>
 
                 <div class="about-card">
                   ${ICONS.clock}
-                  <h3 class="about-card-title font-display">${BUSINESS_INFO.workingHours} Availability</h3>
+                  <h3 class="about-card-title font-display">Direct Phone &amp; Email</h3>
                   <p class="about-card-desc">
-                    Reliable, punctual cleaning crews ready across ${BUSINESS_INFO.location} so
-                    your home or workspace stays spotless on your schedule.
+                    Call ${BUSINESS_INFO.phone} (alt: ${BUSINESS_INFO.altPhone}) or email
+                    ${BUSINESS_INFO.email} to schedule your visit.
                   </p>
                 </div>
 
                 <div class="about-card about-card-wide">
                   <div class="about-districts-head">
                     ${ICONS.mapPin(16)}
-                    <h3 class="font-display">Spaces &amp; Properties We Clean</h3>
+                    <h3 class="font-display">Abuja Base &amp; Kano Bookings</h3>
                   </div>
                   <p class="about-card-desc">
-                    ${BUSINESS_INFO.serviceAreas.join(' · ')}
+                    ${BUSINESS_INFO.location} · Serving ${BUSINESS_INFO.serviceAreas.join(' · ')}
                   </p>
                 </div>
               </div>
@@ -467,12 +514,12 @@
 
     return `
       <section id="services" class="section-muted">
-        <div class="container">
+        <div class="container reveal-on-scroll">
           <div class="section-header-row">
             <div class="section-header-copy">
               <p class="eyebrow">Our Services</p>
               <h2 class="section-heading font-display text-balance">
-                Complete Cleaning Solutions for Every Property
+                Cleaning, Upholstery &amp; Fumigation Solutions
               </h2>
             </div>
 
@@ -540,6 +587,65 @@
     `;
   }
 
+  /* NEW (a): How It Works — 3 steps after Services */
+  function renderHowItWorksSection() {
+    const stepIcons = [ICONS.clipboard, ICONS.clock, ICONS.sparkles];
+    return `
+      <section id="how-it-works" class="section-white">
+        <div class="container reveal-on-scroll">
+          <div class="section-header-copy">
+            <p class="eyebrow">How It Works</p>
+            <h2 class="section-heading font-display text-balance">
+              Simple 3-Step Booking Process
+            </h2>
+          </div>
+
+          <div class="steps-grid">
+            ${HOW_IT_WORKS_STEPS.map(
+              (step, idx) => `
+              <article class="about-card">
+                <div class="service-meta">
+                  <span class="service-num font-display tabular-nums">${step.number}.</span>
+                  ${stepIcons[idx]}
+                </div>
+                <h3 class="about-card-title font-display">${step.title}</h3>
+                <p class="about-card-desc">${step.description}</p>
+              </article>
+            `
+            ).join('')}
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* NEW (b): Trust Bar — client-confirmed items only, zero invented numbers */
+  function renderTrustBarSection() {
+    const iconMap = {
+      mapPin: ICONS.mapPin(20),
+      shield: ICONS.shield,
+      sparkles: ICONS.sparkles,
+      phone: `<span style="color:#D4960D;display:inline-flex">${ICONS.phone('w-5 h-5')}</span>`,
+    };
+    return `
+      <!-- [CONFIRM WITH CLIENT: confirm if claims like Insured staff, Same-day booking, Satisfaction guarantee, Eco-friendly products should replace these items] -->
+      <section id="trust-bar" class="trust-section" aria-label="Service Highlights">
+        <div class="container reveal-on-scroll">
+          <div class="trust-grid">
+            ${TRUST_ITEMS.map(
+              (item) => `
+              <div class="trust-item">
+                ${iconMap[item.icon]}
+                <span class="trust-label">${item.label}</span>
+              </div>
+            `
+            ).join('')}
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
   function renderBlogsSection(showFilter = false, showViewAll = false) {
     const visible =
       state.blogCategory === 'All'
@@ -548,12 +654,12 @@
 
     return `
       <section id="blogs" class="section-white">
-        <div class="container">
+        <div class="container reveal-on-scroll">
           <div class="section-header-row">
             <div class="section-header-copy">
               <p class="eyebrow">Cleaning Journal</p>
               <h2 class="section-heading font-display text-balance">
-                Practical Cleaning Guides for Spotless Homes
+                Practical Care Guides for Homes &amp; Offices
               </h2>
             </div>
 
@@ -626,10 +732,42 @@
     `;
   }
 
+  /* NEW (c): Testimonials — hidden until real client reviews are supplied */
+  function renderTestimonialsSection() {
+    return `
+      <section id="testimonials" class="section-muted" hidden>
+        <div class="container">
+          <div class="section-header-copy">
+            <p class="eyebrow">Client Reviews</p>
+            <h2 class="section-heading font-display text-balance">
+              What Clients Say About ${BUSINESS_INFO.name}
+            </h2>
+          </div>
+
+          <div class="steps-grid">
+            <!-- TODO: replace with real review -->
+            <article class="service-card">
+              <p class="service-summary">Client review pending.</p>
+            </article>
+            <!-- TODO: replace with real review -->
+            <article class="service-card">
+              <p class="service-summary">Client review pending.</p>
+            </article>
+            <!-- TODO: replace with real review -->
+            <article class="service-card">
+              <p class="service-summary">Client review pending.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* NEW (d): FAQ Accordion using native <details>/<summary> */
   function renderFaqSection() {
     return `
       <section id="faqs" class="section-muted">
-        <div class="container">
+        <div class="container reveal-on-scroll">
           <div class="faq-grid">
             <div class="faq-left">
               <p class="eyebrow">FAQ's</p>
@@ -637,30 +775,25 @@
                 Frequently Asked Questions
               </h2>
               <p class="faq-intro">
-                Answers on booking times, areas covered, cleaning supplies, pricing transparency, and
-                scheduling with ${BUSINESS_INFO.name}.
+                Answers on pricing, booking time, cleaning products, Abuja &amp; Kano service
+                areas, and rescheduling with ${BUSINESS_INFO.name}.
               </p>
             </div>
 
             <div class="faq-right">
-              <div class="faq-list">
-                ${FAQS.map((item) => {
-                  const isOpen = state.openFaqId === item.id;
-                  return `
-                    <div class="faq-item">
-                      <button
-                        type="button"
-                        class="faq-trigger"
-                        aria-expanded="${isOpen}"
-                        data-faq-id="${item.id}"
-                      >
-                        <span class="faq-question font-display">${item.question}</span>
-                        ${ICONS.chevronDown(isOpen)}
-                      </button>
-                      ${isOpen ? `<div class="faq-answer">${item.answer}</div>` : ''}
-                    </div>
-                  `;
-                }).join('')}
+              <div>
+                ${FAQS.map(
+                  (item, index) => `
+                  <!-- [CONFIRM WITH CLIENT] -->
+                  <details class="faq-details"${index === 0 ? ' open' : ''}>
+                    <summary class="faq-summary">
+                      <span class="faq-question font-display">${item.question}</span>
+                      ${ICONS.chevronDown}
+                    </summary>
+                    <div class="faq-answer">${item.answer}</div>
+                  </details>
+                `
+                ).join('')}
               </div>
             </div>
           </div>
@@ -669,35 +802,83 @@
     `;
   }
 
+  /* NEW (e): Service Areas List */
+  function renderServiceAreasSection() {
+    return `
+      <section id="service-areas" class="section-white">
+        <div class="container reveal-on-scroll">
+          <div class="section-header-copy">
+            <p class="eyebrow">Service Areas</p>
+            <h2 class="section-heading font-display text-balance">
+              Serving Abuja &amp; Taking Bookings in Kano
+            </h2>
+          </div>
+
+          <div class="areas-grid">
+            <div class="about-card">
+              <div class="about-districts-head">
+                ${ICONS.mapPin(18)}
+                <h3 class="font-display">Abuja, Nigeria</h3>
+              </div>
+              <p class="about-card-desc">
+                Headquartered at ${BUSINESS_INFO.location}, serving residential estates, homes, and
+                commercial properties across Lugbe, Airport Road, Wuse, Maitama, Garki, Asokoro,
+                Gwarinpa, and surrounding Abuja districts.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <div class="about-districts-head">
+                ${ICONS.mapPin(18)}
+                <h3 class="font-display">Kano Bookings</h3>
+              </div>
+              <p class="about-card-desc">
+                Taking scheduled bookings in Kano for Carpet and Upholstery Cleaning, Home and
+                Commercial Cleaning, and Fumigation and Pest Control. Call ${BUSINESS_INFO.phone}
+                to arrange a date.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* NEW (f): Quote Form — validates fields and opens wa.me with pre-filled details */
   function renderQuoteSection() {
     const q = state.quoteSection;
     return `
       <section id="quote" class="section-white-noborder">
-        <div class="container">
+        <div class="container reveal-on-scroll">
           <div class="quote-box">
             <div class="quote-left">
               <div>
                 <p class="eyebrow">Request a Quote</p>
                 <h2 class="section-heading font-display text-balance">
-                  Need Professional Cleaners Today?
+                  Book Cleaning or Fumigation Today
                 </h2>
                 <p class="quote-desc">
-                  Share your property details and cleaning needs for an upfront estimate, or message
-                  us on WhatsApp (${BUSINESS_INFO.workingHours}).
+                  Fill in your name, service, area, and phone number to send your booking details
+                  directly to ${BUSINESS_INFO.name} on WhatsApp.
                 </p>
               </div>
 
               <div class="quote-contacts">
-                <a href="tel:${BUSINESS_INFO.phone}" class="quote-phone-row">
+                <a href="tel:${BUSINESS_INFO.phoneHref}" class="quote-phone-row">
                   <span class="quote-phone-badge">${ICONS.phone('w-4 h-4')}</span>
-                  <span class="tabular-nums">${BUSINESS_INFO.phone}</span>
+                  <span class="tabular-nums">${BUSINESS_INFO.phone} (Alt: ${BUSINESS_INFO.altPhone})</span>
+                </a>
+
+                <a href="mailto:${BUSINESS_INFO.email}" class="quote-loc-row">
+                  <span class="quote-loc-badge">${ICONS.mail}</span>
+                  <span>${BUSINESS_INFO.email}</span>
                 </a>
 
                 <div class="quote-loc-row">
                   <span class="quote-loc-badge">
                     <svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
                   </span>
-                  <span>${BUSINESS_INFO.location} · ${BUSINESS_INFO.workingHours}</span>
+                  <span>${BUSINESS_INFO.location} · Also taking bookings in Kano</span>
                 </div>
 
                 <div style="padding-top:0.5rem">
@@ -721,16 +902,26 @@
                     ? `
                   <div class="submitted-box">
                     ${ICONS.checkCircle}
-                    <h3 class="submitted-title font-display">Quote Request Received</h3>
+                    <h3 class="submitted-title font-display">Ready to Send on WhatsApp</h3>
                     <p class="submitted-desc">
                       Thank you, <strong style="color:#171717">${escapeHtml(q.fullName)}</strong>.
-                      Our scheduling coordinator will contact
-                      <strong class="tabular-nums" style="color:#171717">${escapeHtml(q.phone)}</strong>
-                      shortly regarding ${escapeHtml(q.service)} for ${escapeHtml(q.district)}.
+                      Your request for ${escapeHtml(q.service)} (${escapeHtml(q.area)}) is ready.
+                      If WhatsApp did not open automatically, click below to send it directly:
                     </p>
-                    <button type="button" class="btn-dark-pill" data-reset-quote-section>
-                      Submit Another Request
-                    </button>
+                    <div class="hero-actions" style="margin-top:1.25rem">
+                      <a
+                        href="${q.waHref}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-whatsapp-inline"
+                      >
+                        ${ICONS.whatsapp(16)}
+                        <span>Open WhatsApp Message</span>
+                      </a>
+                      <button type="button" class="btn-dark-pill" style="margin-top:0" data-reset-quote-section>
+                        Edit Details
+                      </button>
+                    </div>
                   </div>
                 `
                     : `
@@ -742,8 +933,9 @@
                           id="quote-name"
                           name="fullName"
                           type="text"
+                          required
                           value="${escapeHtml(q.fullName)}"
-                          placeholder="e.g. Ali Hassan"
+                          placeholder="e.g. Amina Yusuf"
                           class="form-input"
                         />
                       </div>
@@ -753,8 +945,9 @@
                           id="quote-phone"
                           name="phone"
                           type="tel"
+                          required
                           value="${escapeHtml(q.phone)}"
-                          placeholder="e.g. +92XXXXXXXXXX"
+                          placeholder="e.g. +234 810 555 5768"
                           class="form-input tabular-nums"
                         />
                       </div>
@@ -762,13 +955,13 @@
 
                     <div class="form-row-2">
                       <div>
-                        <label for="quote-district" class="form-label">Property Type</label>
-                        <select id="quote-district" name="district" class="form-input">
+                        <label for="quote-area" class="form-label">Area / Location</label>
+                        <select id="quote-area" name="area" class="form-input">
                           ${BUSINESS_INFO.serviceAreas
                             .map(
                               (area) =>
                                 `<option value="${escapeHtml(area)}"${
-                                  q.district === area ? ' selected' : ''
+                                  q.area === area ? ' selected' : ''
                                 }>${escapeHtml(area)}</option>`
                             )
                             .join('')}
@@ -787,21 +980,10 @@
                       </div>
                     </div>
 
-                    <div>
-                      <label for="quote-details" class="form-label">Cleaning Details</label>
-                      <textarea
-                        id="quote-details"
-                        name="details"
-                        rows="3"
-                        placeholder="Briefly describe the rooms, upholstery, or cleaning service needed..."
-                        class="form-input"
-                      >${escapeHtml(q.details)}</textarea>
-                    </div>
-
                     ${q.error ? `<p role="alert" class="form-error">${escapeHtml(q.error)}</p>` : ''}
 
                     <button type="submit" class="btn-submit-quote">
-                      Request a Quote
+                      Send Quote via WhatsApp
                     </button>
                   </form>
                 `
@@ -814,18 +996,57 @@
     `;
   }
 
+  /* NEW (g): Final CTA Banner above the footer */
+  function renderFinalCtaBanner() {
+    return `
+      <section class="cta-banner-section">
+        <div class="container cta-banner-inner reveal-on-scroll">
+          <div>
+            <p class="page-banner-eyebrow">Abuja &amp; Kano · ${BUSINESS_INFO.name}</p>
+            <h2 class="cta-banner-title font-display text-balance">
+              Ready for a Cleaner, Pest-Free Space?
+            </h2>
+            <p class="cta-banner-desc">
+              Chat with ${BUSINESS_INFO.legalName} on WhatsApp or call ${BUSINESS_INFO.phone} to
+              schedule carpet, home, commercial cleaning, or fumigation.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <a
+              href="${BUSINESS_INFO.whatsappUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-amber"
+            >
+              ${ICONS.whatsapp(16)}
+              <span style="margin-left:0.5rem">Book on WhatsApp</span>
+            </a>
+            <a href="tel:${BUSINESS_INFO.phoneHref}" class="btn-whatsapp-dark">
+              ${ICONS.phone('w-4 h-4')}
+              <span>Call ${BUSINESS_INFO.phone}</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
   function renderMainContent() {
     if (state.currentPage === 'services') {
       return `
         ${renderPageBanner({
           eyebrow: 'Services',
-          title: 'Cleaning Services Built for Homes & Workspaces',
+          title: 'Carpet, Home, Commercial Cleaning & Fumigation',
           description:
-            'From home deep cleaning and sofa extraction to kitchen, bathroom, and post-construction detailing.',
+            'Serving Off Lugbe Express Way and across Abuja, Nigeria—plus scheduled bookings in Kano.',
         })}
         ${renderServicesSection(false)}
+        ${renderHowItWorksSection()}
+        ${renderTrustBarSection()}
         ${renderFaqSection()}
+        ${renderServiceAreasSection()}
         ${renderQuoteSection()}
+        ${renderFinalCtaBanner()}
       `;
     }
 
@@ -833,13 +1054,16 @@
       return `
         ${renderPageBanner({
           eyebrow: 'About Us',
-          title: 'Meet Maiwanki Cleaning — Reliable Cleaning Specialists',
+          title: 'Maiwanki Cleaning & Facility Management Services Ltd',
           description:
-            'Our verified cleaners deliver spotless, checklist-driven care for homes, offices, and renovated spaces.',
+            'Based Off Lugbe Express Way, Abuja, delivering residential, commercial, upholstery, and pest control services in Abuja and Kano.',
         })}
         ${renderAboutSection(true)}
+        ${renderTrustBarSection()}
+        ${renderServiceAreasSection()}
         ${renderFaqSection()}
         ${renderQuoteSection()}
+        ${renderFinalCtaBanner()}
       `;
     }
 
@@ -847,12 +1071,13 @@
       return `
         ${renderPageBanner({
           eyebrow: 'Blogs',
-          title: 'Cleaning Guides, Upholstery Care & Hygiene Tips',
+          title: 'Cleaning, Upholstery & Fumigation Tips',
           description:
-            'Practical advice from the Maiwanki Cleaning team on deep cleaning schedules, stain removal, and post-renovation dust cleanup.',
+            'Practical advice from Maiwanki Cleaning on maintaining carpets, sofas, homes, offices, and pest-free spaces.',
         })}
         ${renderBlogsSection(true, false)}
         ${renderQuoteSection()}
+        ${renderFinalCtaBanner()}
       `;
     }
 
@@ -860,9 +1085,14 @@
       ${renderHeroSection()}
       ${renderAboutSection(false)}
       ${renderServicesSection(true)}
+      ${renderHowItWorksSection()}
+      ${renderTrustBarSection()}
       ${renderBlogsSection(false, true)}
+      ${renderTestimonialsSection()}
       ${renderFaqSection()}
+      ${renderServiceAreasSection()}
       ${renderQuoteSection()}
+      ${renderFinalCtaBanner()}
     `;
   }
 
@@ -890,7 +1120,7 @@
           </div>
           <div class="modal-blog-footer">
             <span style="font-size:0.875rem;font-weight:500;color:#525252">
-              Need help booking a cleaning service?
+              Ready to book cleaning or fumigation?
             </span>
             <a
               href="${BUSINESS_INFO.whatsappUrl}"
@@ -917,7 +1147,7 @@
         <div class="modal-panel" data-stop-propagation>
           <div class="modal-header">
             <div>
-              <p class="modal-eyebrow">${BUSINESS_INFO.name} · ${BUSINESS_INFO.location}</p>
+              <p class="modal-eyebrow">${BUSINESS_INFO.name} · ${BUSINESS_INFO.shortLocation}</p>
               <h3 id="quote-modal-title" class="modal-title font-display">Request a Quote</h3>
             </div>
             <button type="button" class="modal-close-btn" data-close-quote-modal aria-label="Close quote modal">
@@ -931,15 +1161,26 @@
             <div style="padding:2rem 0">
               ${ICONS.checkCircle}
               <h4 class="font-display" style="margin-top:1rem;font-size:1.25rem;font-weight:700;color:#0a0a0a">
-                Request Submitted
+                Ready to Send on WhatsApp
               </h4>
               <p style="margin-top:0.5rem;font-size:0.875rem;line-height:1.625;color:#525252">
-                Thank you, ${escapeHtml(qm.fullName)}. A ${BUSINESS_INFO.name} coordinator will reach out to
-                <strong class="tabular-nums" style="color:#171717">${escapeHtml(qm.phone)}</strong> shortly.
-                For quick booking, call
-                <a href="tel:${BUSINESS_INFO.phone}" class="tabular-nums" style="font-weight:600;color:#0a0a0a;text-decoration:underline">${BUSINESS_INFO.phone}</a>.
+                Thank you, ${escapeHtml(qm.fullName)}. If WhatsApp did not open automatically, click
+                below to send your ${escapeHtml(qm.service)} request (${escapeHtml(qm.area)}), or
+                call
+                <a href="tel:${BUSINESS_INFO.phoneHref}" class="tabular-nums" style="font-weight:600;color:#0a0a0a;text-decoration:underline">${BUSINESS_INFO.phone}</a>.
               </p>
-              <button type="button" class="btn-dark-pill" data-close-quote-modal>Done</button>
+              <div class="hero-actions" style="margin-top:1.25rem">
+                <a
+                  href="${qm.waHref}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-whatsapp-inline"
+                >
+                  ${ICONS.whatsapp(16)}
+                  <span>Open WhatsApp</span>
+                </a>
+                <button type="button" class="btn-dark-pill" style="margin-top:0" data-close-quote-modal>Done</button>
+              </div>
             </div>
           `
               : `
@@ -950,6 +1191,7 @@
                   id="modal-name"
                   name="fullName"
                   type="text"
+                  required
                   value="${escapeHtml(qm.fullName)}"
                   placeholder="Your full name"
                   class="form-input"
@@ -963,19 +1205,20 @@
                     id="modal-phone"
                     name="phone"
                     type="tel"
+                    required
                     value="${escapeHtml(qm.phone)}"
-                    placeholder="+92XXXXXXXXXX"
+                    placeholder="+234 810 555 5768"
                     class="form-input tabular-nums"
                   />
                 </div>
                 <div>
-                  <label for="modal-district" class="form-label">Property Type</label>
-                  <select id="modal-district" name="district" class="form-input">
+                  <label for="modal-area" class="form-label">Area / Location</label>
+                  <select id="modal-area" name="area" class="form-input">
                     ${BUSINESS_INFO.serviceAreas
                       .map(
                         (area) =>
                           `<option value="${escapeHtml(area)}"${
-                            qm.district === area ? ' selected' : ''
+                            qm.area === area ? ' selected' : ''
                           }>${escapeHtml(area)}</option>`
                       )
                       .join('')}
@@ -995,25 +1238,14 @@
                 </select>
               </div>
 
-              <div>
-                <label for="modal-details" class="form-label">Details (Optional)</label>
-                <textarea
-                  id="modal-details"
-                  name="details"
-                  rows="2"
-                  placeholder="Describe rooms, sofa/carpet count, or cleaning needs..."
-                  class="form-input"
-                >${escapeHtml(qm.details)}</textarea>
-              </div>
-
               ${qm.error ? `<p role="alert" class="form-error">${escapeHtml(qm.error)}</p>` : ''}
 
               <div class="modal-quote-actions">
-                <a href="tel:${BUSINESS_INFO.phone}" class="modal-call-link">
+                <a href="tel:${BUSINESS_INFO.phoneHref}" class="modal-call-link">
                   <span style="color:#D4960D;display:inline-flex">${ICONS.phone('w-3.5 h-3.5')}</span>
                   <span class="tabular-nums">Call ${BUSINESS_INFO.phone}</span>
                 </a>
-                <button type="submit" class="btn-amber-modal">Submit Request</button>
+                <button type="submit" class="btn-amber-modal">Send via WhatsApp</button>
               </div>
             </form>
           `
@@ -1027,12 +1259,44 @@
     }
   }
 
+  let revealObserver = null;
+
+  function initScrollReveal() {
+    const els = document.querySelectorAll('.reveal-on-scroll');
+    if (!els.length) return;
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || typeof IntersectionObserver !== 'function') {
+      els.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+
+    if (revealObserver) {
+      revealObserver.disconnect();
+    }
+
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    els.forEach((el) => revealObserver.observe(el));
+  }
+
   function renderApp() {
     const mainEl = document.getElementById('page-main');
     if (mainEl) {
       mainEl.innerHTML = renderMainContent();
     }
     renderModals();
+    initScrollReveal();
   }
 
   function navigateTo(page) {
@@ -1063,10 +1327,12 @@
     renderModals();
   }
 
-  function validateQuote(fullName, phone) {
-    const cleanedPhone = phone.replace(/\s+/g, '');
+  function validateQuote(fullName, phone, area, service) {
+    const cleanedPhone = phone.replace(/[\s\-()]/g, '');
     if (!fullName.trim()) return 'Please enter your full name.';
     if (!/^\+?\d{7,15}$/.test(cleanedPhone)) return 'Please enter a valid phone number.';
+    if (!area) return 'Please select a location.';
+    if (!service) return 'Please select a service.';
     return '';
   }
 
@@ -1107,14 +1373,6 @@
         return;
       }
 
-      const faqBtn = target.closest('[data-faq-id]');
-      if (faqBtn) {
-        const id = faqBtn.getAttribute('data-faq-id');
-        state.openFaqId = state.openFaqId === id ? null : id;
-        renderApp();
-        return;
-      }
-
       const blogBtn = target.closest('[data-open-blog]');
       if (blogBtn) {
         const postId = blogBtn.getAttribute('data-open-blog');
@@ -1123,20 +1381,19 @@
         return;
       }
 
-      if (target.closest('[data-close-blog]') || (target.id === 'blog-modal')) {
+      if (target.closest('[data-close-blog]') || target.id === 'blog-modal') {
         state.selectedBlogPost = null;
         renderModals();
         return;
       }
 
-      if (target.closest('[data-close-quote-modal]') || (target.id === 'quote-modal')) {
+      if (target.closest('[data-close-quote-modal]') || target.id === 'quote-modal') {
         closeQuoteModal();
         return;
       }
 
       if (target.closest('[data-reset-quote-section]')) {
         state.quoteSection.submitted = false;
-        state.quoteSection.details = '';
         renderApp();
       }
     });
@@ -1157,30 +1414,31 @@
       const form = event.target;
       if (form.id === 'inline-quote-form') {
         event.preventDefault();
-        const err = validateQuote(state.quoteSection.fullName, state.quoteSection.phone);
+        const q = state.quoteSection;
+        const err = validateQuote(q.fullName, q.phone, q.area, q.service);
         if (err) {
-          state.quoteSection.error = err;
+          q.error = err;
           renderApp();
           return;
         }
-        state.quoteSection.error = '';
-        state.quoteSection.submitted = true;
+        q.error = '';
+        q.waHref = buildWhatsAppQuoteUrl(q);
+        q.submitted = true;
+        window.open(q.waHref, '_blank', 'noopener,noreferrer');
         renderApp();
       } else if (form.id === 'modal-quote-form') {
         event.preventDefault();
-        const cleanedPhone = state.quoteModal.phone.replace(/\s+/g, '');
-        if (!state.quoteModal.fullName.trim()) {
-          state.quoteModal.error = 'Please enter your name.';
+        const qm = state.quoteModal;
+        const err = validateQuote(qm.fullName, qm.phone, qm.area, qm.service);
+        if (err) {
+          qm.error = err;
           renderModals();
           return;
         }
-        if (!/^\+?\d{7,15}$/.test(cleanedPhone)) {
-          state.quoteModal.error = 'Please enter a valid phone number.';
-          renderModals();
-          return;
-        }
-        state.quoteModal.error = '';
-        state.quoteModal.submitted = true;
+        qm.error = '';
+        qm.waHref = buildWhatsAppQuoteUrl(qm);
+        qm.submitted = true;
+        window.open(qm.waHref, '_blank', 'noopener,noreferrer');
         renderModals();
       }
     });
