@@ -44,6 +44,10 @@
       summary:
         'Deep extraction and stain treatment for carpets, fabric sofas, dining chairs, and rugs to lift embedded dust and odors.',
       responseTime: 'Abuja & Kano',
+      image: 'images/services/carpet-upholstery.jpg',
+      imageWidth: 1376,
+      imageHeight: 768,
+      imageAlt: 'Cleaning specialist deep-extracting a beige fabric sofa and woven carpet in Abuja',
     },
     {
       id: 'home-cleaning',
@@ -53,6 +57,10 @@
       summary:
         'Thorough residential and commercial cleaning for apartments, houses, offices, and facility spaces with trained staff.',
       responseTime: 'Abuja & Kano',
+      image: 'images/services/home-commercial.jpg',
+      imageWidth: 1376,
+      imageHeight: 768,
+      imageAlt: 'Uniformed cleaner wiping a marble kitchen countertop in a bright home in Abuja',
     },
     {
       id: 'fumigation-pest',
@@ -71,6 +79,10 @@
       summary:
         'Fabric-safe upholstery refresh designed to remove surface spots, allergens, and buildup from lounges and bedrooms.',
       responseTime: 'Scheduled visit',
+      image: 'images/services/sofa-extraction.jpg',
+      imageWidth: 1280,
+      imageHeight: 720,
+      imageAlt: 'Freshly cleaned cream sectional sofa and sunlit hardwood living room floor',
     },
     {
       id: 'facility-management',
@@ -80,6 +92,10 @@
       summary:
         'Ongoing cleaning and facility upkeep for Abuja workplaces, plazas, clinics, and commercial buildings.',
       responseTime: 'Custom schedule',
+      image: 'images/services/facility-office.jpg',
+      imageWidth: 1376,
+      imageHeight: 768,
+      imageAlt: 'Commercial facility cleaner detailing a wooden conference table in a modern office',
     },
     {
       id: 'post-renovation-clean',
@@ -89,6 +105,10 @@
       summary:
         'Detailed dust removal, floor scrubbing, kitchen and bathroom wipe-downs, and fumigation prep before move-in.',
       responseTime: 'Abuja & Kano',
+      image: 'images/services/post-renovation.jpg',
+      imageWidth: 1376,
+      imageHeight: 768,
+      imageAlt: 'Cleaner polishing hardwood floors and window sills in a newly finished apartment',
     },
   ];
 
@@ -547,6 +567,23 @@
                 (service) => `
               <article class="service-card">
                 <div>
+                  <div class="service-card-media">
+                    ${
+                      service.image
+                        ? `<img
+                            src="${service.image}"
+                            alt="${escapeHtml(service.imageAlt)}"
+                            width="${service.imageWidth}"
+                            height="${service.imageHeight}"
+                            loading="lazy"
+                            class="service-card-img"
+                          />`
+                        : `<div class="service-card-placeholder" role="img" aria-label="${escapeHtml(service.title)}">
+                            ${ICONS.shield}
+                            <span>${escapeHtml(service.title)}</span>
+                          </div>`
+                    }
+                  </div>
                   <div class="service-meta">
                     <span class="service-num font-display tabular-nums">${service.number}.</span>
                     <span>${service.category} · ${service.responseTime}</span>
